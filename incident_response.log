@@ -1,0 +1,113 @@
+2025-11-10 13:50:31,616 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:50:31,616 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:50:31,616 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:50:37,109 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:50:37,109 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:50:37,109 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:50:37,109 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:50:38,115 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:50:38,115 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:50:38,115 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:50:38,115 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:50:38,115 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:50:38,115 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:56:35,842 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:56:35,843 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:56:35,843 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:56:35,843 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:56:36,844 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:56:36,844 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:56:36,844 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:56:36,844 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:56:36,844 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:56:36,844 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:56:48,902 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:56:48,902 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:56:48,902 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:56:48,902 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:56:49,907 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:56:49,907 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:56:49,907 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:56:49,907 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:56:49,907 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:56:49,907 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:57:04,799 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:57:04,799 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:57:04,799 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:57:04,799 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:57:05,804 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:57:05,804 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:57:05,804 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:57:05,804 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:57:05,805 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:57:05,805 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:57:23,835 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:57:23,835 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:57:23,835 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:57:23,835 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:57:24,835 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:57:24,836 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:57:24,836 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:57:24,836 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:57:24,836 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:57:24,836 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:57:34,285 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:57:34,285 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:57:34,285 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:57:34,285 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:57:35,290 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:57:35,290 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:57:35,290 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:57:35,291 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:57:35,291 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:57:35,291 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:57:46,208 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:57:46,208 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:57:46,208 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:57:46,208 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:57:47,214 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:57:47,214 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:57:47,214 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:57:47,214 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:57:47,214 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:57:47,214 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:57:58,949 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:57:58,950 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:57:58,950 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:57:58,950 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:57:59,955 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:57:59,955 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:57:59,955 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:57:59,955 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:57:59,955 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:57:59,955 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:58:18,475 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:58:18,475 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:58:18,475 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:58:18,475 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:58:19,475 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:58:19,476 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:58:19,476 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:58:19,476 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:58:19,476 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:58:19,476 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:58:37,033 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:58:37,033 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:58:37,033 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:58:37,033 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:58:38,038 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:58:38,039 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:58:38,039 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:58:38,039 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:58:38,039 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:58:38,039 - incident_response - INFO - Incident response workflow completed
+2025-11-10 13:58:52,421 - incident_response - INFO - Incident Response Automation Script started
+2025-11-10 13:58:52,421 - incident_response - INFO - Starting isolation of machine: 192.168.1.100
+2025-11-10 13:58:52,421 - incident_response - INFO - Network access disabled for 192.168.1.100
+2025-11-10 13:58:52,421 - incident_response - INFO - Starting forensic data collection from: 192.168.1.100
+2025-11-10 13:58:53,426 - incident_response - INFO - Forensic data collected from 192.168.1.100: {'system_logs': 'Simulated system logs', 'network_connections': 'Simulated network connections', 'running_processes': 'Simulated process list', 'file_system_changes': 'Simulated file changes'}
+2025-11-10 13:58:53,426 - incident_response - INFO - Starting password reset for users: ['user1', 'user2', 'admin']
+2025-11-10 13:58:53,426 - incident_response - INFO - Password reset for user user1
+2025-11-10 13:58:53,426 - incident_response - INFO - Password reset for user user2
+2025-11-10 13:58:53,426 - incident_response - INFO - Password reset for user admin
+2025-11-10 13:58:53,426 - incident_response - INFO - Incident response workflow completed
